@@ -1,0 +1,7 @@
+1)this is apple
+2)this is orange
+3)this is banana
+4)this is mango
+5)this is guava
+6)this is kiwi
+7)this is cherry

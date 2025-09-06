@@ -1,0 +1,302 @@
+[
+    {
+      "id": 1,
+      "name": "Alice",
+      "gender": "Female",
+      "age": 28,
+      "city": "New York",
+      "details": {
+        "email": "alice@example.com",
+        "phone": "123-456-7890",
+        "address": {
+          "street": "1st Ave",
+          "zip": "10001"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "gender": "Male",
+      "age": 32,
+      "city": "Chicago",
+      "details": {
+        "email": "bob@example.com",
+        "phone": "234-567-8901",
+        "address": {
+          "street": "2nd St",
+          "zip": "60601"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Charlie",
+      "gender": "Male",
+      "age": 25,
+      "city": "San Francisco",
+      "details": {
+        "email": "charlie@example.com",
+        "phone": "345-678-9012",
+        "address": {
+          "street": "3rd Blvd",
+          "zip": "94101"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "David",
+      "gender": "Male",
+      "age": 29,
+      "city": "Houston",
+      "details": {
+        "email": "david@example.com",
+        "phone": "456-789-0123",
+        "address": {
+          "street": "4th Ln",
+          "zip": "77001"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Eva",
+      "gender": "Female",
+      "age": 35,
+      "city": "Seattle",
+      "details": {
+        "email": "eva@example.com",
+        "phone": "567-890-1234",
+        "address": {
+          "street": "5th Dr",
+          "zip": "98101"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "Frank",
+      "gender": "Male",
+      "age": 26,
+      "city": "Boston",
+      "details": {
+        "email": "frank@example.com",
+        "phone": "678-901-2345",
+        "address": {
+          "street": "6th Ct",
+          "zip": "02101"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "Grace",
+      "gender": "Female",
+      "age": 31,
+      "city": "Miami",
+      "details": {
+        "email": "grace@example.com",
+        "phone": "789-012-3456",
+        "address": {
+          "street": "7th Rd",
+          "zip": "33101"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Henry",
+      "gender": "Male",
+      "age": 27,
+      "city": "Denver",
+      "details": {
+        "email": "henry@example.com",
+        "phone": "890-123-4567",
+        "address": {
+          "street": "8th Pkwy",
+          "zip": "80201"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "Ivy",
+      "gender": "Female",
+      "age": 24,
+      "city": "Dallas",
+      "details": {
+        "email": "ivy@example.com",
+        "phone": "901-234-5678",
+        "address": {
+          "street": "9th Way",
+          "zip": "75201"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "Jack",
+      "gender": "Male",
+      "age": 30,
+      "city": "Atlanta",
+      "details": {
+        "email": "jack@example.com",
+        "phone": "012-345-6789",
+        "address": {
+          "street": "10th Ln",
+          "zip": "30301"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "Kim",
+      "gender": "Female",
+      "age": 33,
+      "city": "Phoenix",
+      "details": {
+        "email": "kim@example.com",
+        "phone": "123-555-7890",
+        "address": {
+          "street": "11th St",
+          "zip": "85001"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "Leo",
+      "gender": "Male",
+      "age": 29,
+      "city": "Philadelphia",
+      "details": {
+        "email": "leo@example.com",
+        "phone": "234-666-8901",
+        "address": {
+          "street": "12th Ave",
+          "zip": "19101"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "name": "Mona",
+      "gender": "Female",
+      "age": 26,
+      "city": "San Diego",
+      "details": {
+        "email": "mona@example.com",
+        "phone": "345-777-9012",
+        "address": {
+          "street": "13th St",
+          "zip": "92101"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "Nick",
+      "gender": "Male",
+      "age": 36,
+      "city": "Las Vegas",
+      "details": {
+        "email": "nick@example.com",
+        "phone": "456-888-0123",
+        "address": {
+          "street": "14th Rd",
+          "zip": "89101"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "Olive",
+      "gender": "Female",
+      "age": 27,
+      "city": "Austin",
+      "details": {
+        "email": "olive@example.com",
+        "phone": "567-999-1234",
+        "address": {
+          "street": "15th Blvd",
+          "zip": "73301"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "Paul",
+      "gender": "Male",
+      "age": 34,
+      "city": "Orlando",
+      "details": {
+        "email": "paul@example.com",
+        "phone": "678-000-2345",
+        "address": {
+          "street": "16th Ln",
+          "zip": "32801"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "name": "Queen",
+      "gender": "Female",
+      "age": 28,
+      "city": "Minneapolis",
+      "details": {
+        "email": "queen@example.com",
+        "phone": "789-111-3456",
+        "address": {
+          "street": "17th Dr",
+          "zip": "55401"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "Rick",
+      "gender": "Male",
+      "age": 30,
+      "city": "Portland",
+      "details": {
+        "email": "rick@example.com",
+        "phone": "890-222-4567",
+        "address": {
+          "street": "18th Way",
+          "zip": "97201"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "Sara",
+      "gender": "Female",
+      "age": 31,
+      "city": "Charlotte",
+      "details": {
+        "email": "sara@example.com",
+        "phone": "901-333-5678",
+        "address": {
+          "street": "19th Pl",
+          "zip": "28201"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Tom",
+      "gender": "Male",
+      "age": 25,
+      "city": "Indianapolis",
+      "details": {
+        "email": "tom@example.com",
+        "phone": "012-444-6789",
+        "address": {
+          "street": "20th Ct",
+          "zip": "46201"
+        }
+      }
+    }
+  ]
